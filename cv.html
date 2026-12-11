@@ -95,6 +95,50 @@ ul.bul li::before{
 .foot{ position:absolute; left:14mm; right:14mm; bottom:10mm; display:flex; justify-content:space-between; border-top:1px solid var(--line); padding-top:3mm; }
 .foot a{ color:var(--ink-3); text-decoration:none; }
 [hidden]{ display:none !important; }
+
+/* ===== v2: portfolio visual language ===== */
+:root{ --ink-3:#86827A; }
+.name{ font-size:52px; letter-spacing:-.03em; }
+.role{ font-size:17px; font-weight:400; color:var(--ink-3); }
+.contacts a,.contacts span.v{ border-bottom:0; padding:2px 0 3px; }
+.contacts .lbl{ padding:4px 0 3px; }
+.lede{ font-size:14px; line-height:1.55; color:var(--ink); }
+h2{ font-weight:400; font-size:26px; line-height:1.1; letter-spacing:-.025em; margin-bottom:5mm; }
+.job h3{ font-family:var(--display); font-weight:500; font-size:16px; letter-spacing:-.01em; }
+.job .co{ color:var(--ink); }
+.job .co span{ color:var(--ink-3); }
+.card{ background:none; border-radius:0; padding:0; margin-bottom:3mm; }
+.card h4{ font-weight:500; font-size:12px; margin-bottom:.4mm; }
+.card p{ color:var(--ink-3); font-size:10.5px; }
+.pill{ border-radius:2px; padding:3px 7px; }
+.proj{ background:none; border-radius:0; padding:0; grid-template-columns:36mm 1fr; margin-bottom:3.6mm; }
+.proj h4{ font-size:15px; letter-spacing:-.01em; }
+.skill h4,.edu h4{ font-weight:500; }
+.skill p,.edu p{ color:var(--ink-3); }
+.foot{ border-top:0; }
+/* more air */
+.edu2{ display:block; }
+.edu2 .edu{ margin-bottom:3.6mm; }
+.edu2 .edu .lbl{ margin-bottom:1.5mm; }
+.edu2 .edu h4{ font-family:var(--display); font-weight:500; font-size:16px; line-height:1.3; letter-spacing:-.01em; }
+.edu2 .edu p{ font-size:11.5px; line-height:1.55; color:var(--ink-2); margin-top:1mm; }
+/* cleaner glass bead */
+ul.bul li::before{ top:5px; width:7px; height:7px;
+  background:radial-gradient(45% 35% at 35% 28%, #fff 0%, rgba(255,255,255,0) 100%), radial-gradient(circle at 50% 50%, #F4F2EE 0%, #DCD8D0 100%) !important;
+  box-shadow:inset 0 0 0 .6px rgba(21,21,21,.28) !important; }
+.skills2{ display:grid; grid-template-columns:1fr 1fr; column-gap:8mm; }
+.page:nth-of-type(2) aside h2{ margin-top:0; }
+.page:nth-of-type(2) aside .pills{ margin-bottom:9mm; }
+.lede{ margin-bottom:9mm; }
+h2{ margin-bottom:6mm; }
+.job{ margin-bottom:8mm; }
+ul.bul li{ margin-bottom:2.6mm; }
+.card{ margin-bottom:3.6mm; }
+.page:nth-of-type(2) .job{ margin-bottom:8mm; }
+.page:nth-of-type(2) ul.bul li{ margin-bottom:2.8mm; }
+.skill{ margin-bottom:4.4mm; }
+.edu{ margin-bottom:4.4mm; }
+
 </style>
 </head>
 <body>
@@ -159,7 +203,7 @@ ul.bul li::before{
       </div>
 
       <h2 style="margin-top:6mm">AI in my work</h2>
-      <div class="card"><h4>Vibe coding</h4><p>Portfolio, landing pages and case studies coded with Claude and Claude Code</p></div>
+      <div class="card"><h4>Vibe coding</h4><p>Portfolio, landing pages and the Ukrainian Nature app for iOS and Android, built with Claude Code</p></div>
       <div class="card"><h4>AI prototyping</h4><p>Data-filled clickable prototypes in hours; Figma screens through AI and Figma MCP</p></div>
       <div class="card"><h4>Motion and animation</h4><p>Cursor-follow characters, scroll-driven 3D, micro-interactions</p></div>
       <div class="card"><h4>AI image and video</h4><p>Consistent characters, frame-scrubbed video, product visuals</p></div>
@@ -173,7 +217,7 @@ ul.bul li::before{
 <section class="page">
   <div class="cols">
     <div>
-      <h2>Experience, continued</h2>
+      
 
       <div class="job">
         <span class="lbl">Sep 2024 – Jan 2025</span>
@@ -195,7 +239,17 @@ ul.bul li::before{
         </ul>
       </div>
 
-      <h2 style="margin-top:3mm">Selected projects</h2>
+      <h2 style="margin-top:2mm">Education</h2>
+      <div class="edu2">
+      <div class="edu"><span class="lbl">2026</span><h4>Product Expedition</h4><p>Product design intensive: product thinking, competitive analysis, metrics, hypothesis validation, monetization, an end-to-end product case</p></div>
+      <div class="edu"><span class="lbl">2024 – 2025</span><h4>Creative Practice</h4><p>UX/UI Advanced: research, design strategy, IA, design systems</p></div>
+      <div class="edu"><span class="lbl">2023</span><h4>Projector Institute</h4><p>Mobile Apps Design: iOS and Material guidelines, navigation, prototyping</p></div>
+      <div class="edu"><span class="lbl">2022 – 2023</span><h4>Beetroot Academy</h4><p>UI/UX Designer: research, adaptive design, prototyping, design to dev handoff</p></div>
+      <div class="edu"><span class="lbl">2022</span><h4>Creative Practice</h4><p>Figma and web design basics</p></div>
+      <div class="edu"><span class="lbl">2005 – 2010</span><h4>Zhytomyr State Technological University</h4><p>Master’s degree in Computer science: Automated control of technological processes</p></div>
+    </div>
+      <!-- Selected projects hidden for now, remove the hidden attribute to show them again -->
+      <div class="projects" hidden><h2 style="margin-top:3mm">Selected projects</h2>
       <div class="proj"><div><h4>PlanTy</h4><span class="lbl">Product and brand, iOS concept</span></div><p>AI calorie tracker built around a ceramic-plate metaphor: onboarding, AI scan, paywall strategy with conversion hypotheses, brand identity and tone of voice.</p></div>
       <div class="proj"><div><h4>Ukrainian Nature</h4><span class="lbl">Mobile app, iOS and Android, vibe-coded</span></div><p>Immersive app about Ukraine’s nature: full-screen landscapes with ambient sound for a few minutes of calm. Concept, UX/UI and a working React Native and Expo build: 64 locations, collections, a map of Ukraine, a collection for the occupied territories.</p></div>
       <div class="proj"><div><h4>Indigo Panda AI</h4><span class="lbl">Landing page, motion</span></div><p>A landing page for an AI orchestration platform structured as a funnel, with a character whose head follows the cursor, built from AI video and coded with AI.</p></div>
@@ -205,9 +259,15 @@ ul.bul li::before{
       <div class="proj" hidden><div><h4>Dayling</h4><span class="lbl">Product design</span></div><p>English learning app for Ukrainian children aged 6 to 12: practice, mini-games, achievements and gamification.</p></div>
       <div class="proj"><div><h4>OS monogram</h4><span class="lbl">Personal brand</span></div><p>A one-hairline monogram and six geometric marks for the principles I design by.</p></div>
     </div>
+      </div>
 
     <aside>
-      <h2>Skills</h2>
+      <h2>Languages</h2>
+      <div class="pills"><span class="pill">Ukrainian: native</span><span class="pill">English: Upper-Intermediate</span></div>
+
+      <h2 style="margin-top:4.5mm">Skills</h2>
+      
+      <div>
       <div class="skill"><h4>Product thinking</h4><p>Hypotheses and metrics, North star, monetization and paywalls, A/B testing</p></div>
       <div class="skill"><h4>UX research</h4><p>Interviews, surveys, benchmarking, CJM, personas, archetypes, usability testing</p></div>
       <div class="skill"><h4>Structure</h4><p>Information architecture, user flows, wireframes, interaction design</p></div>
@@ -215,16 +275,8 @@ ul.bul li::before{
       <div class="skill"><h4>Visual</h4><p>Typography, grids, color, brand identity, illustration</p></div>
       <div class="skill"><h4>Leadership</h4><p>Client communication, presentations, leading a team of 5</p></div>
 
-      <h2 style="margin-top:4.5mm">Languages</h2>
-      <div class="pills"><span class="pill">Ukrainian: native</span><span class="pill">English: Upper-Intermediate</span></div>
-
-      <h2 style="margin-top:4.5mm">Education</h2>
-      <div class="edu"><span class="lbl">2026</span><h4>Product Expedition</h4><p>Product design intensive: product thinking, competitive analysis, metrics, hypothesis validation, monetization, an end-to-end product case</p></div>
-      <div class="edu"><span class="lbl">2024 – 2025</span><h4>Creative Practice</h4><p>UX/UI Advanced: research, design strategy, IA, design systems</p></div>
-      <div class="edu"><span class="lbl">2023</span><h4>Projector Institute</h4><p>Mobile Apps Design: iOS and Material guidelines, navigation, prototyping</p></div>
-      <div class="edu"><span class="lbl">2022 – 2023</span><h4>Beetroot Academy</h4><p>UI/UX Designer: research, adaptive design, prototyping, design to dev handoff</p></div>
-      <div class="edu"><span class="lbl">2022</span><h4>Creative Practice</h4><p>Figma and web design basics</p></div>
-      <div class="edu"><span class="lbl">2005 – 2010</span><h4>Zhytomyr State Technological University</h4><p>Master’s degree in Computer science: Automated control of technological processes</p></div>
+      </div>
+      
     </aside>
   </div>
 
