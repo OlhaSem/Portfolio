@@ -6285,6 +6285,16 @@ onScroll();
 @media(prefers-reduced-motion:reduce){ .ai-cover::before{ transition:none; } }
 /* video covers the phone edge to edge (no 1px strip of the still underneath) */
 .un-ph video{ inset:-1px; width:calc(100% + 2px); height:calc(100% + 2px); }
+/* mobile: every decision reads text first, then its screens; single phones stay phone-sized */
+@media(max-width:767px){
+  .cs-doc.un .cl-dec{ margin-top:72px; gap:24px; }
+  .cs-doc.un .cl-dec > .cl-dt{ order:1; }
+  .cs-doc.un .cl-dec > .cl-phone,.cs-doc.un .cl-dec > .un-pair,.cs-doc.un .cl-dec.rev > .un-pair,.cs-doc.un .cl-dec.rev > .cl-phone{ order:2; }
+  .cs-doc.un .cl-dec > .cl-phone{ width:min(240px,64%); }
+  .cs-doc.un .un-pair{ gap:12px; }
+  .cs-doc.un .un-pair .cl-phone{ width:calc(50% - 6px); max-width:200px; }
+  .cs-doc.un .un-hero{ border-radius:2px; }
+}
 </style>
 <script>
 /* How I work: one line mark that turns into the next as you scroll.
