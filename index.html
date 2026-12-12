@@ -6295,6 +6295,16 @@ onScroll();
   .cs-doc.un .un-pair .cl-phone{ width:calc(50% - 6px); max-width:200px; }
   .cs-doc.un .un-hero{ border-radius:2px; }
 }
+/* cover sized by its phones (no percentage heights: Safari can blow them up) */
+.ai-cover,.ai-card:only-child .ai-cover{ aspect-ratio:auto !important; height:auto; padding:4.5% 6%; align-items:center; }
+.un-ph{ height:auto !important; aspect-ratio:auto; width:15.5%; flex:none; }
+.un-ph::before{ content:""; display:block; padding-top:217.4%; }
+.un-ph--side{ width:13.3%; height:auto !important; }
+@media(max-width:767px){
+  .ai-cover,.ai-card:only-child .ai-cover{ padding:8% 5%; gap:4%; }
+  .un-ph{ width:30%; }
+  .un-ph--side{ width:25%; }
+}
 </style>
 <script>
 /* How I work: one line mark that turns into the next as you scroll.
