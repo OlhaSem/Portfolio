@@ -2108,6 +2108,22 @@ p,li,dd,figcaption,.summary,.case-sub,.sec-sub,.stext,.cs-standfirst{ text-wrap:
   html .cases.m-focus > .case{ transition:opacity .5s cubic-bezier(.2,.7,.2,1); }
   html .cases.m-focus > .case.reveal:not(.m-on),html .cases.m-focus > .case:not(.m-on){ opacity:.4 !important; }
 }
+/* covers and their captions sit closer */
+.cases .case{ gap:20px !important; }
+.ai-card .lab-cat{ margin-top:16px !important; }
+@media(max-width:767px){ .cases .case{ gap:16px !important; } }
+/* Contact on desktop: headline and OS in one row, then email and links in one row above the copyright */
+@media(min-width:900px){
+  #contact .sec-lead > div:first-child{ display:contents; }
+  #contact .sec-lead{ display:grid !important; grid-template-columns:minmax(0,1fr) auto; column-gap:clamp(40px,6vw,120px); row-gap:0; align-items:center; }
+  #contact .c-h{ grid-column:1; grid-row:1; margin:0 !important; }
+  #contact .sec-mark.mk-fig{ grid-column:2; grid-row:1; align-self:center; margin:0 !important; }
+  #contact .c-mail{ grid-column:1; grid-row:2; margin:clamp(72px,9vw,128px) 0 0 !important; }
+  #contact .c-links{ grid-column:2; grid-row:2; justify-self:end; margin:clamp(72px,9vw,128px) 0 0 !important; }
+  #contact{ padding-bottom:40px !important; }
+}
+/* Contact: painting caption centred under the OS */
+#contact .gem-sig .mk-cap,#contact .gem-sig.lensing .mk-cap{ left:50% !important; right:auto !important; width:max-content; max-width:none; text-align:center; align-items:center; transform:translateX(-50%) !important; }
 /* Indigo Panda: colours across the full column */
 .cs-doc[data-case="panda"] .swatches{ width:100%; gap:10px; margin-top:28px; }
 .cs-doc[data-case="panda"] .swatches span{ flex:1 1 0; height:auto; aspect-ratio:1; border-radius:2px; box-shadow:inset 0 0 0 1px rgba(255,255,255,.06); }
